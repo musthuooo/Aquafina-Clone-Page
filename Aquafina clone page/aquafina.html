@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        #box1 {
+            background-color: #0047BA;
+            height: 120px;
+            width: 1265px;
+            margin-right: 5px;
+            display: flex;
+        }
+
+        #logo1 {
+            color: white;
+            height: 130px;
+            width: 200px;
+            margin-left: 150px;
+        }
+
+        #prod {
+            color: white;
+            margin-top: 65px;
+            margin-left: 50px;
+            letter-spacing: 1px;
+            font-family: sans-serif;
+            font-weight: 500;
+        }
+
+        #line {
+            color: white;
+            margin-top: 62px;
+            margin-left: 20px;
+        }
+
+        #loc {
+            color: white;
+            margin-top: 65px;
+            margin-left: 35px;
+            letter-spacing: 1px;
+            font-family: sans-serif;
+            font-weight: 500;
+        }
+
+        #box2 {
+            /* height: 700px; */
+            /* background-color: burlywood; */
+            display: flex;
+            background-image: url('407d6564-e0f2-4071-bf08-0820bd34f380.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        #logo2 {
+            height: 650px;
+            /* width: 500; */
+            margin-top: 50px;
+            margin-left: 10px;
+        }
+
+        #logo3 {
+            height: 180px;
+            margin-left: 30px;
+            /* margin-bottom: 200px; */
+            margin-top: 130px;
+        }
+
+        #box3 {
+            padding: 45px;
+            display: flex;
+        }
+
+        #listing {
+            list-style-type: none;
+            color: #0047BA;
+            padding: 60px 0;
+            margin-left: 70px;
+            font-size: medium;
+            display: flex;
+            /* display: inline-block; */
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        #listing {
+            list-style-type: none;
+            color: #0047BA;
+            padding: 40px 20px;
+            margin-left: 70px;
+            font-size: medium;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .fa {
+            padding: 8px;
+            font-size: 30px;
+            width: 30px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50%;
+        }
+
+        .fa-facebook {
+            background: #3B5998;
+            color: white;
+        }
+
+        .fa-twitter {
+            background: #55ACEE;
+            color: white;
+        }
+
+        .fa-instagram {
+            background: #125688;
+            color: white;
+        }
+
+        #icons {
+            margin-left: 350px;
+            width: 400px;
+            height: 150px;
+            /* margin-right: 100px; */
+            /* margin-bottom: 150px; */
+        }
+
+        #img_foot {
+            width: 100px;
+            margin-top: 80px;
+            margin-right: 100px;
+        }
+
+        /* #logo4{
+            width: 100px;
+            margin-top: 100px;
+            /* margin-left: 100px; */
+            /* margin-right: 200px; */
+        /* } */ 
+        #end1{
+            color: #0047BA;
+            font-size: x-small;
+            text-align: center;
+        }
+        #end2{
+            padding: 20px;
+        }
+
+        .button-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 300px;
+            /* width: 100px; */
+            /* margin-bottom: 500px; */
+        }
+
+        .button-container button {
+            background-color: transparent;
+            color: #0072CE; /* Aquafina Blue */
+            border: 2px solid #0072CE;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+      .button-container button:hover {
+        background-color: #0072CE;
+        color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div id="box1">
+        <img id="logo1" src="/aquafina_white_text.png" alt="">
+        <h4 id="prod">Our Products</h4>
+        <h3 id="line">|</h3>
+        <h4 id="loc">Product Locator</h4>
+        <h3 id="line">|</h3>
+        <h4 id="loc">Drink Up</h4>
+    </div>
+
+    <div id="box2">
+        <img id="logo2" src="/aqf-cans@3x.png" alt="">
+        <img id="logo3" src="/aquafina-blue-logo-01@3x.png" alt="">
+    </div>
+    <div id="box3">
+        <ul id="listing">
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Our Products</li>
+            <li>Product Locator</li>
+            <li>Drink Up</li>
+        </ul>
+        <ul id="listing">
+            <li>I want to serve Aquafina</li>
+            <li>Pepsi Co</li>
+            <li>Terms of Use</li>
+            <li>Privacy and Policy</li>
+        </ul>
+        <ul id="listing">
+            <li>Contact Us</li>
+            <li>Help/FAQ</li>
+            <li>About Our Ads</li>
+            <li>Accessibility Statement</li>
+        </ul>
+        <div id="icons">
+            <a href="#" class="fa fa-facebook"></a>
+            <a href="#" class="fa fa-twitter"></a>
+            <a href="#" class="fa fa-instagram"></a>
+        </div>
+         <div class="button-container">
+           <button id="btn1">Our Products</button>
+           <button id="btn2">Product Locator</button>
+         </div>
+        <div>
+            <!-- <img id="logo4" src="/Aquafina-logo-removebg-preview.png" alt=""> -->
+        </div>
+    </div>
+    <hr style="border-top: 1px dashed grey;">
+    <div id="end2" >
+        <p id="end1">Copyright © 2018 PepsiCo, Inc. All rights reserved.
+            AQUAFINA, FLAVORSPLASH and ECO-FINA BOTTLE ARE REGISTERED TRADEMARKS OF PEPSICO, INC</p>
+    </div>
+
+</body>
+</html>                                                            
